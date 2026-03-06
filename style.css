@@ -1,0 +1,491 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    padding: 40px 0;
+    text-align: center;
+}
+
+nav ul { list-style: none; }
+nav ul li { display: inline; margin: 0 20px; }
+
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+/* Home Slideshow */
+.hero {
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.slideshow {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    animation: slideAnim 15s infinite;
+}
+
+@keyframes slideAnim {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+/* Home Grid */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.featured-grid img { width: 100%; display: block; }
+
+/* Photography Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-auto-flow: dense;
+    gap: 15px;
+    padding: 20px;
+}
+
+.item.landscape { grid-column: span 2; }
+.item img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Design Page */
+.design-stack { padding: 20px; }
+.design-item img { width: 100%; margin-bottom: 30px; border-radius: 4px; }
+
+/* Contact Page */
+.contact-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 50px auto;
+    gap: 50px;
+    padding: 20px;
+}
+
+.profile-pic { width: 100%; border-radius: 10px; margin-bottom: 20px; }
+
+.contact-form form { display: flex; flex-direction: column; gap: 15px; }
+input, textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-family: inherit;
+}
+
+button {
+    padding: 15px;
+    background: #000;
+    color: #fff;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+/* --- The Pink Archive Aesthetic --- */
+
+body {
+    margin: 0;
+    background-color: #f9e2e7; /* Pink background as requested */
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    color: #000;
+}
+
+/* Big Centered Header */
+.centered-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px 40px;
+    text-align: center;
+}
+
+.huge-title {
+    font-size: 3.5rem; /* Bigger title */
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.center-nav {
+    display: flex;
+    gap: 30px; /* More space between links */
+}
+
+.center-nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 1.1rem; /* Bigger links */
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: opacity 0.3s;
+}
+
+.center-nav a:hover {
+    opacity: 0.5;
+}
+
+/* Small Sub-Bar */
+.sub-info-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+/* Horizontal Grid of 4 */
+.horizontal-vault {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Exactly 4 in a horizontal row */
+    gap: 20px;
+    padding: 0 40px 100px;
+}
+
+.vault-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* White Border around pictures */
+.white-frame {
+    background-color: #ffffff; /* White border as requested */
+    padding: 12px; /* Thickness of the border */
+    aspect-ratio: 1.4 / 1;
+    display: flex;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); /* Soft shadow for depth */
+}
+
+.white-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bottom Text Styling */
+.card-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.name {
+    text-transform: none;
+}
+
+.action {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1100px) {
+    .horizontal-vault { grid-template-columns: repeat(2, 1fr); }
+    .huge-title { font-size: 2.5rem; }
+}
+/* --- Slideshow Fix --- */
+
+.hero-slideshow {
+    width: 100%;
+    height: 80vh; /* This ensures it takes up 80% of the screen height */
+    position: relative;
+    overflow: hidden;
+    background-color: #fff; /* Fallback if images don't load */
+    border-top: 15px solid #f9e2e7; /* Blends with your pink background */
+    border-bottom: 15px solid #f9e2e7;
+}
+
+.slide-wrapper {
+    display: flex;
+    width: 300%; /* Total width for 3 images */
+    height: 100%;
+    animation: slideTransition 12s infinite; /* Automatic movement */
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* Added a white frame effect inside the slideshow for the aesthetic */
+    border: 20px solid #fff; 
+    box-sizing: border-box;
+}
+
+/* Simple animation to make it move */
+@keyframes slideTransition {
+    0% { transform: translateX(0%); }
+    30% { transform: translateX(0%); }
+    33% { transform: translateX(-33.33%); }
+    63% { transform: translateX(-33.33%); }
+    66% { transform: translateX(-66.66%); }
+    96% { transform: translateX(-66.66%); }
+    100% { transform: translateX(0%); }
+}
+/* --- Design Page Specifics --- */
+
+.design-stack {
+    max-width: 1000px; /* Keeps the horizontal images from getting too stretched */
+    margin: 0 auto;
+    padding: 0 40px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px; /* Big gap between projects for a clean look */
+}
+
+.design-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* White frame specifically for horizontal images */
+.white-frame-horizontal {
+    background-color: #ffffff;
+    padding: 15px; /* Thick white border */
+    aspect-ratio: 16 / 9; /* Perfect horizontal widescreen ratio */
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.white-frame-horizontal:hover {
+    transform: translateY(-5px);
+}
+
+.white-frame-horizontal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Metadata for the design projects */
+.design-card .card-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.design-card .action {
+    text-decoration: underline;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.design-card .action:hover {
+    opacity: 1;
+}
+
+/* Mobile: Adjust padding */
+@media (max-width: 600px) {
+    .design-stack {
+        padding: 0 20px 60px;
+    }
+    .white-frame-horizontal {
+        padding: 10px;
+    }
+}
+/* --- Contact & Bio Page Styles --- */
+
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* Bio Layout */
+.bio-section {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.white-frame-bio {
+    background-color: #ffffff;
+    padding: 15px;
+    aspect-ratio: 1 / 1;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.white-frame-bio img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bio-text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.bio-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Modern Form Styling */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-group input, 
+.form-group textarea {
+    background: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 15px;
+    font-family: inherit;
+    font-size: 1rem;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #000;
+}
+
+.submit-btn {
+    background: #000;
+    color: #fff;
+    padding: 20px;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.submit-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .bio-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}\/* Ensure the grid stays in one horizontal line */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 0 40px 80px;
+    background-color: #f9e2e7; /* Keeping the pink background */
+}
+
+.home-column img {
+    width: 100%;
+    height: auto;
+    border: 15px solid #ffffff; /* The white border you asked for */
+    box-sizing: border-box;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: contain; /* Shows the whole image, no zoom */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #ffffff; /* Adds a background color to fill any gaps */
+    border: 20px solid #fff; 
+}
+/* --- New Hero Section (Static) --- */
+
+.hero-feature {
+    width: 100%;
+    padding: 20px 40px 60px; /* Space around the big photo */
+    display: flex;
+    justify-content: center;
+    background-color: #f9e2e7; /* Pink background */
+    box-sizing: border-box;
+}
+
+.white-frame-hero {
+    background-color: #ffffff;
+    padding: 20px; /* Thick white border */
+    width: 100%;
+    max-width: 1200px; /* Keeps it from getting too giant on big screens */
+    aspect-ratio: 16 / 9; /* Modern widescreen shape */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.white-frame-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the photo fill the frame perfectly */
+    display: block;
+}
+
+/* The Grid below stays the same */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0 40px 80px;
+}
